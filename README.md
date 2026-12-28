@@ -13,18 +13,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Richa-builds-lab&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Richa-builds-lab&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Richa-builds-lab&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ## 🧩 LeetCode Statistics
 
@@ -36,12 +24,6 @@
 
 <p align="center">
   <img src="https://leetcode-stats-six.vercel.app/291richaanand/graph?theme=dark&width=800" alt="LeetCode Submission Graph" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Richa-builds-lab&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
